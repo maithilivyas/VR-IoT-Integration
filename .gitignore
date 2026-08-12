@@ -1,0 +1,44 @@
+# Arduino / ESP32 / NodeMCU Build Artifacts
+build/
+bin/
+*.hex
+*.elf
+*.bin
+
+# Unreal Engine (In case the Unreal project folder is added here)
+**/Binaries/
+**/Build/
+**/DerivedDataCache/
+**/Intermediate/
+**/Saved/
+**/DerivedDataCache/
+**/Plugins/Developer/
+**/ActiveClassRedirects.ini
+**/AssetRegistryCache.bin
+**/*.VC.db
+**/*.VC.opendb
+**/*.sln
+**/*.suo
+**/*.sdf
+**/*.opensdf
+**/*.layout
+**/*.ipch
+**/*.user
+**/*.userossc
+**/*.userprefs
+**/*.sln.docstates
+
+# IDE / Editors
+.vscode/
+.idea/
+.vs/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# OS temp files
+.DS_Store
+Thumbs.db
+Desktop.ini
