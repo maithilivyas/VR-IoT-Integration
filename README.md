@@ -56,9 +56,6 @@ This project is a seamless integration of immersive Virtual Reality and physical
 
 ---
 
-## 👥 Credits & Collaboration
+## 👥 Credits
 
-This project was built collaboratively:
 - **Maithili Vyas** — System Integration, Architecture Design, and Presentation.
-- **Jagdish** — IoT Firmware Development and Hardware Assembly.
-- **Gyanendra** — VR Environment Development and Hand-Gesture OSC Mapping in Unreal Engine.
